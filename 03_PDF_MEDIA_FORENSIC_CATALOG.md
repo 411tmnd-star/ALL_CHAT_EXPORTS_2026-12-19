@@ -19,7 +19,7 @@ MHTML was parsed from its MIME headers and quoted-printable HTML part to recover
 | [411IGO.pdf](411IGO.pdf) | 27,376,943 | `bb81ce5c270e93b0235d2917a3096b519d79d46f` | Text and summary extracted; visual page review not completed |
 | [ewo.pdf](ewo.pdf) | 39,555,176 | `bf155856ef76377ad89b2c97adc67031fb08d910` | Large text extraction; no parser truncation warning observed |
 | [kiii.pdf](kiii.pdf) | 7,543,513 | `062efc3304d7a36c4d48afd91490424a665b9430` | Text and summary extracted |
-| [pdf.pdf](pdf.pdf) | 50,377,968 | `f60a027a6c141bbd6d26936e60f1f3f5fe516d` | **PARTIAL** — parser warned that ~114,028 tokens exceeded its 102,400-token maximum and automatically trimmed the input |
+| [pdf.pdf](pdf.pdf) | 50,377,968 | `f60a027a6c141bbd6d26936a8e60f1f3f5fe516d` | **PARTIAL** — parser warned that ~114,028 tokens exceeded its 102,400-token maximum and automatically trimmed the input |
 | [sssss.pdf](sssss.pdf) | 9,120,751 | `392faec6db496c3b456667470103a93917c564f9` | Text and summary extracted |
 | [wherre.pdf](wherre.pdf) | 6,436,710 | `6e507ea1323bc31a6c9892c1e28c5c6b2b577eae` | Text and summary extracted |
 
