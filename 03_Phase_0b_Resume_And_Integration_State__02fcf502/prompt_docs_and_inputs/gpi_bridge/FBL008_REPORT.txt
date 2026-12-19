@@ -1,0 +1,144 @@
+
+============================================================================================================================
+FBL-008  camp_shirt      baseline: out_fbl_008/baseline/camp_shirt_master.blend   |   fixed: out_fbl_008/fbl008/camp_shirt_master.blend
+============================================================================================================================
+  measure                            TRUE DYNAMIC BASELINE      FBL-008 FIXED BUILD        gate                   result
+
+ 1. RING (membership fixed before the pass, reused by the gate)
+  ring vertices                      1426                       1426                                              
+  ring definition                    REQ-01 dynamic             static build indices                              
+  surface distance min/med/max mm    7.786 / 9.59 / 21.617      0.149 / 0.3 / 0.3                                 
+
+ 2. G1  ring -> shell within 1.0 mm
+  G1_surface (O-7 cloud, 0.25 mm)    0.00 % (0/1426)            100.00 % (1426/1426)       >= 99 %                PASS
+  G1_raw (nearest vertex, logged)    0.00 % (0/1426)            85.48 % (1219/1426)        not gated (O-7)        
+
+ 3. G2  ring -> shell surface <= 1.0 mm
+  G2                                 0.00 % (0/1426)            100.00 % (1426/1426)       100 %                  PASS
+  REQ-01 window [0.1, 1.0] mm        0.00 % (0/1426)            100.00 % (1426/1426)       logged                 
+
+ 4. G3  ring not inside the shell solid
+  G3                                 100.00 % (1426/1426)       100.00 % (1426/1426)       100 %                  PASS
+  ring vertices inside shell         0                          0                                                 
+  all collar verts inside Tee solid  17                         82                         audit only             
+
+ 5. BODY  collar vertices inside the mannequin (all 67554)
+  inside_body                        0                          0                          0                      PASS
+  min signed distance to body mm     1.951                      4.133                                             
+
+ 6. MESH INTEGRITY
+  final_leaf_degenerate_triangles    0                          0                          0                      PASS
+  min triangle area m2               -                          1.062e-09                  >= 1e-10               
+  sliver apex moves / max mm         -                          8 / 0.0243                                        
+  leaf min quad-area ratio           0.219                      0.232                      >= unseated            PASS
+  leaf min gap over shirt mm         1.83                       1.43                       >= 0.5                 PASS
+  leaf verts under shirt             0                          0                          0                      PASS
+  rim scallop max mm                 1.34                       1.32                       <= 2.0                 PASS
+
+ 7. FRONT OPENING + STAND HEIGHT
+  opening chord m                    0.15101                    0.17076                    >= baseline            PASS
+  edges / faces across the opening   0 / 0                      0 / 0                      0 / 0                  PASS
+  verts in opening corridor          0                          0                          0                      PASS
+  empty 10-deg ring sectors          10                         10                         == baseline            PASS
+    from..to deg                     -50..50                    -50..50                                           
+  seat: opening excluded deg         -                          135.5                                             
+  longest collar edge m              0.00277                    0.00557                                           
+     stand column height, median mm per 30-deg sector (baseline -> fixed):
+       -180..-150    16.13 ->  16.26
+       -150..-120     16.1 ->  16.24
+       -120.. -90    15.99 ->  15.59
+        -90.. -60    17.73 ->  18.08
+        -60.. -30    18.35 ->  19.86
+        +30.. +60    19.31 ->  19.75
+        +60.. +90    18.17 ->  18.05
+        +90..+120    15.81 ->  15.46
+       +120..+150    15.99 ->  16.14
+       +150..+180    16.09 ->  16.23
+  largest median height change mm    -                          1.51                       reported, not gated    
+
+ 8. CONTRACT + BUILD QUALITY GATE
+  collar vertices / faces            67554 / 67552              67554 / 67552              67554, == baseline     PASS
+  vertex groups                      n=2                        n=2 same                   == baseline            PASS
+  material slots                     n=1                        n=1 same                   == baseline            PASS
+  UV layers                          n=1                        n=1 same                   == baseline            PASS
+  Garment objects                    n=4                        n=4 same                   == baseline            PASS
+  Tee vertices / faces               577924 / 578072            577924 / 578072            == baseline            PASS
+  collar modifiers left              0                          0                          0                      PASS
+  build_archetype quality gate       True                       True                       True                   PASS
+
+  camp_shirt: ALL GATES PASS
+
+============================================================================================================================
+FBL-008  rugby_polo      baseline: out_fbl_008/baseline/rugby_polo_master.blend   |   fixed: out_fbl_008/fbl008/rugby_polo_master.blend
+============================================================================================================================
+  measure                            TRUE DYNAMIC BASELINE      FBL-008 FIXED BUILD        gate                   result
+
+ 1. RING (membership fixed before the pass, reused by the gate)
+  ring vertices                      1429                       1426                                              
+  ring definition                    REQ-01 dynamic             static build indices                              
+  surface distance min/med/max mm    0.001 / 9.662 / 19.073     0.08 / 0.3 / 0.343                                
+
+ 2. G1  ring -> shell within 1.0 mm
+  G1_surface (O-7 cloud, 0.25 mm)    12.18 % (174/1429)         100.00 % (1426/1426)       >= 99 %                PASS
+  G1_raw (nearest vertex, logged)    9.24 % (132/1429)          93.62 % (1335/1426)        not gated (O-7)        
+
+ 3. G2  ring -> shell surface <= 1.0 mm
+  G2                                 12.18 % (174/1429)         100.00 % (1426/1426)       100 %                  PASS
+  REQ-01 window [0.1, 1.0] mm        11.48 % (164/1429)         99.93 % (1425/1426)        logged                 
+
+ 4. G3  ring not inside the shell solid
+  G3                                 91.46 % (1307/1429)        100.00 % (1426/1426)       100 %                  PASS
+  ring vertices inside shell         122                        0                                                 
+  all collar verts inside Tee solid  199                        34                         audit only             
+
+ 5. BODY  collar vertices inside the mannequin (all 67554)
+  inside_body                        0                          0                          0                      PASS
+  min signed distance to body mm     0.5                        0.5                                               
+
+ 6. MESH INTEGRITY
+  final_leaf_degenerate_triangles    0                          0                          0                      PASS
+  min triangle area m2               -                          1.096e-09                  >= 1e-10               
+  sliver apex moves / max mm         -                          5 / 0.0209                                        
+  leaf min quad-area ratio           0.096                      0.367                      >= unseated            PASS
+  leaf min gap over shirt mm         2.1                        2.22                       >= 0.5                 PASS
+  leaf verts under shirt             0                          0                          0                      PASS
+  rim scallop max mm                 0.44                       0.26                       <= 2.0                 PASS
+
+ 7. FRONT OPENING + STAND HEIGHT
+  opening chord m                    0.03989                    0.05095                    >= baseline            PASS
+  edges / faces across the opening   0 / 0                      0 / 0                      0 / 0                  PASS
+  verts in opening corridor          0                          0                          0                      PASS
+  empty 10-deg ring sectors          2                          2                          == baseline            PASS
+    from..to deg                     -10..10                    -10..10                                           
+  seat: opening excluded deg         -                          29.8                                              
+  longest collar edge m              0.00391                    0.0051                                            
+     stand column height, median mm per 30-deg sector (baseline -> fixed):
+       -180..-150    22.23 ->  22.61
+       -150..-120    20.68 ->  21.51
+       -120.. -90    10.52 ->  19.38
+        -90.. -60     16.1 ->  21.26
+        -60.. -30    21.54 ->  22.22
+        -30..  +0    23.07 ->  23.12
+         +0.. +30    22.93 ->   23.2
+        +30.. +60    21.46 ->  22.52
+        +60.. +90    15.76 ->  20.93
+        +90..+120    10.05 ->  18.66
+       +120..+150    20.25 ->  20.54
+       +150..+180     22.2 ->  22.56
+  largest median height change mm    -                          8.86                       reported, not gated    
+
+ 8. CONTRACT + BUILD QUALITY GATE
+  collar vertices / faces            67554 / 67552              67554 / 67552              67554, == baseline     PASS
+  vertex groups                      n=2                        n=2 same                   == baseline            PASS
+  material slots                     n=1                        n=1 same                   == baseline            PASS
+  UV layers                          n=1                        n=1 same                   == baseline            PASS
+  Garment objects                    n=4                        n=4 same                   == baseline            PASS
+  Tee vertices / faces               587237 / 587248            587237 / 587248            == baseline            PASS
+  collar modifiers left              0                          0                          0                      PASS
+  build_archetype quality gate       True                       True                       True                   PASS
+
+  rugby_polo: ALL GATES PASS
+
+============================================================================================================================
+FBL-008 VERDICT: PASS (both garments, every gate)
+============================================================================================================================

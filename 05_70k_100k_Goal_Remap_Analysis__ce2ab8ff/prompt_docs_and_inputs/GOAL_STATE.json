@@ -1,0 +1,89 @@
+{
+  "schema": "maximus.goal_state/1",
+  "updated_utc": "2026-12-02T05:30:06+00:00",
+  "north_star": {
+    "target_usd": 70000,
+    "deadline_date": "2027-01-31",
+    "window_days": 60,
+    "pillars": {
+      "pillar_1_fashion_engine_and_personal_shopper": {
+        "range_usd": [24000, 45000],
+        "sub_offers": {
+          "hero_drops_usd": [5000, 7500],
+          "personal_shopper_usd": [12000, 20000],
+          "agency_licenses_usd": [10000, 25000],
+          "immediate_launch_ads_ngn": [180000, 250000]
+        }
+      },
+      "pillar_2_reusable_systems_scrapers_us_proxy_b2b": {
+        "range_usd": [14000, 19000]
+      },
+      "pillar_3_gpu_and_3dgs_spatial_showrooms": {
+        "range_usd": [7000, 10000]
+      },
+      "pillar_4_gta6_creator_jv": {
+        "range_usd": [5000, 6000],
+        "ring_fenced": true,
+        "ip_isolation_required": true
+      }
+    }
+  },
+  "active_gate": "gate_0",
+  "gates": {
+    "gate_0": {
+      "name": "Dec 2 16-SKU Launch",
+      "status": "in_progress",
+      "target_sku_count": 16,
+      "priority_skus": ["BS-ATHLETIC-001", "BS-POLO-001", "BS-RINGER-001"],
+      "single_wall_blocks_required": [
+        "athletic_11panel_v1",
+        "polo_rugby_v1",
+        "tee_crew_v1",
+        "hoodie_heavy_v1"
+      ],
+      "exit_checks": [
+        "16_skus_gwn_inside_0_0_0",
+        "agx_luminance_p10_0.02_p99_0.96",
+        "swc_better_style_9_16_ads_delivered",
+        "zero_v1_body_regression"
+      ]
+    },
+    "gate_1": {
+      "name": "Minimus v2 + Cloudflare Pages/R2 Trojan Demos",
+      "status": "pending",
+      "trojan_demo_target_count": 5,
+      "hosting_stack": ["Cloudflare Pages", "Cloudflare R2", "SparkJS", "gsplat"],
+      "exit_checks": [
+        "minimus_v2_physics_lanes_verified",
+        "five_trojan_demos_live_on_cloudflare",
+        "webgl_glb_under_15mb_max_4_influences",
+        "first_pillar_2_and_3_deals_pitched"
+      ]
+    },
+    "gate_2": {
+      "name": "70K Personal Shopper & Licensing",
+      "status": "pending",
+      "exit_checks": [
+        "personal_shopper_pipeline_productized",
+        "agency_licensing_pack_shipped",
+        "cumulative_revenue_70000_usd_by_2027_01_31"
+      ]
+    }
+  },
+  "invariants": {
+    "body_v1_frozen_path": "01_BODY_AUTHORITY",
+    "body_v1_verts": 13380,
+    "body_v1_bones_lod0": 152,
+    "body_v1_bones_lod1": 24,
+    "skinning_mode": "LBS_plus_CorrectiveSmooth_ZERO_DQS",
+    "clavicle_locked_deg": [0, 0, 0],
+    "g5_locked_value": 0,
+    "gwn_dtype": "float64",
+    "gwn_inside_required": [0, 0, 0],
+    "physics_cm_scale": 100.0,
+    "open_cloth_shell_body_index": -1,
+    "max_blind_retries": 1,
+    "colab_l4_exclusive_owner": "antigravity",
+    "remote_agent_approval_preset": "request review"
+  }
+}

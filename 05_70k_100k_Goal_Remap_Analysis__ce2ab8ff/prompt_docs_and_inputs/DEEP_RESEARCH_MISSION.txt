@@ -1,0 +1,978 @@
+# DEEP RESEARCH MISSION
+## 411 Python Engineering Capability Expansion — Pure Python + Headless Blender Execution Architecture
+
+### 1. ROLE
+
+Act as a Principal Python Systems Architect, Computational Geometry Engineer, Blender Pipeline Architect, Automation Engineer, and Open-Source Technology Researcher.
+
+Your assignment is to research and design an extensible Python engineering ecosystem that expands my existing Python capabilities by integrating Blender as a headless, programmable 3D execution engine.
+
+This is not a Blender tutorial.
+
+The objective is to turn Python into a versatile engineering control plane capable of executing computational, mathematical, geometric, automation, media, data-processing, and 3D production workflows.
+
+Use available MCP knowledge tools, GitHub repositories, official documentation, research papers, software specifications, and working open-source implementations.
+
+Do not invent capabilities, APIs, repository features, or compatibility claims.
+
+---
+
+### 2. EXISTING ENGINEERING CONTEXT
+
+Use my previously supplied research and architecture documents as the starting point.
+
+The relevant documents include:
+
+- 411 Python Engineering Ecosystem: Future-State Systems Architecture.
+- Maximus Architecture and Codebase Audit.
+- Headless Blender With Antigravity SDK research.
+- Maximus garment construction, geometry, physics and rendering specifications.
+
+The existing architecture proposes a:
+
+**Hybrid Microkernel–Hexagonal Dataflow Monolith.**
+
+Its primary layers are:
+
+1. Python Execution Core.
+2. Computational Capabilities.
+3. Specialized Domain Engines.
+4. Workflow Orchestration.
+5. Reusable Engineering Skills.
+6. AI and Engineering Experience Layer.
+
+Existing capabilities include:
+
+- Mathematical and numerical algorithms.
+- Computational geometry.
+- Mesh processing.
+- Surface placement.
+- Audio and signal processing.
+- Browser automation.
+- Data processing.
+- File and repository management.
+- Knowledge retrieval.
+- Engineering workflow orchestration.
+
+There are existing skill families W01–W24. Some skills were previously marked as blocked by the lack of a qualified headless Blender Python environment.
+
+Re-audit their current status. Do not assume previous qualification states remain valid.
+
+### Maximus integration target
+
+Maximus is an important target application for the expanded ecosystem.
+
+Its existing engineering direction includes:
+
+- Deterministic Python execution.
+- Headless Blender workers.
+- NumPy and PyTorch numerical processing.
+- Geometry and topology validation.
+- NPZ binary checkpoints.
+- Garment geometry construction.
+- Cloth physics and multi-layer reconstruction.
+- Blender rendering and export.
+- glTF and Three.js integration.
+- Automated quality gates.
+
+Preserve the existing distinction between simulation geometry, render geometry, and their topology mappings.
+
+Do not redesign Maximus unnecessarily. Identify how the broader Python capability ecosystem can support it through reusable skills and well-defined interfaces.
+
+---
+
+### 3. PRIMARY OBJECTIVE
+
+Research how to build a **Pure Python Engineering Platform with a Headless Blender Execution Layer**.
+
+The architecture must establish two complementary capabilities:
+
+**A. Pure Python engineering**
+
+The majority of algorithms, computation, automation, validation, data transformation and orchestration should operate in standard CPython without requiring Blender.
+
+**B. Blender engineering**
+
+Blender should become an optional, reusable execution subsystem for operations requiring:
+
+- 3D geometry.
+- Mesh construction and modification.
+- Rigging and skinning.
+- Procedural modeling.
+- UV processing.
+- Material and shader generation.
+- Scene construction.
+- Camera and lighting configuration.
+- Animation.
+- Simulation.
+- Rendering.
+- 3D asset conversion.
+- Export and packaging.
+
+The two capabilities must work together without making the entire Python ecosystem dependent on Blender.
+
+---
+
+### 4. MCP KNOWLEDGE AND RESEARCH STRATEGY
+
+First discover the MCP tools actually available in the current ChatGPT environment.
+
+Do not assume a tool is installed simply because it exists in an online tutorial.
+
+Use available tools according to their functions:
+
+**Context7**
+- Resolve exact library identifiers.
+- Retrieve current, version-specific documentation.
+- Research Python packages, Blender APIs, numerical libraries, workflow frameworks and data-processing tools.
+- Verify actual API signatures and compatibility.
+
+**DeepWiki**
+- Inspect GitHub repository architecture.
+- Understand internal implementation.
+- Locate extension points and integration patterns.
+- Investigate how established projects organize their execution engines.
+
+**GitHub MCP**
+- Search repositories and source code.
+- Inspect implementation files.
+- Examine release history and commits.
+- Evaluate tests, issues, maintenance, dependencies and licenses.
+- Identify production-ready alternatives to custom implementations.
+
+**Firecrawl MCP**
+- Search and retrieve official technical documentation.
+- Research developer resources and engineering publications.
+- Investigate open-source projects and implementation examples.
+- Retrieve relevant research papers where available.
+
+Use additional MCP knowledge or computational tools when genuinely useful.
+
+Follow this evidence hierarchy:
+
+1. Official documentation and specifications.
+2. Actual source code and tagged releases.
+3. Maintainer documentation and engineering discussions.
+4. Peer-reviewed research and technical papers.
+5. Reproducible benchmarks.
+6. Community reports.
+
+For every major technology recommendation, establish:
+
+- What it does.
+- How it works.
+- Current supported version.
+- Python compatibility.
+- Operating system compatibility.
+- License.
+- Maintenance status.
+- Known limitations.
+- Integration complexity.
+- Whether it is genuinely necessary.
+
+Compare alternatives rather than automatically selecting the most popular package.
+
+---
+
+### 5. RESEARCH TRACK A — PURE PYTHON CAPABILITY EXPANSION
+
+Design a reusable Python engineering capability catalogue.
+
+Research the most valuable foundational capabilities.
+
+Include:
+
+**Python execution and systems engineering**
+- Python packaging and environments.
+- Type annotations and protocols.
+- Pydantic validation.
+- CLI development.
+- Configuration management.
+- Subprocess execution.
+- Process isolation.
+- File transactions.
+- Logging and observability.
+- Error handling and recovery.
+- Async execution.
+- Multiprocessing.
+- Threading.
+- Caching.
+- SQLite and persistence.
+- Hashing and artifact integrity.
+
+**Numerical and mathematical computing**
+- NumPy.
+- SciPy.
+- SymPy.
+- Linear algebra.
+- Matrix transformations.
+- SVD.
+- Optimization.
+- Numerical conditioning.
+- Floating-point error analysis.
+- Interpolation.
+- Signal processing.
+- Statistical analysis.
+- Spatial mathematics.
+
+**Computational geometry**
+- Mesh topology.
+- Polygon operations.
+- Triangulation.
+- Convex hulls.
+- Spatial indexes.
+- BVH acceleration.
+- Ray casting.
+- Collision detection.
+- Distance queries.
+- Signed distance fields.
+- Boolean geometry.
+- Robust geometric predicates.
+
+**Data and interoperability**
+- JSON.
+- NPZ and NPY.
+- PyArrow.
+- Parquet.
+- SQLite.
+- glTF.
+- USD.
+- OBJ.
+- PLY.
+- FBX.
+- HDF5.
+
+Evaluate format suitability instead of adopting every format.
+
+**Automation and integration**
+- Filesystem automation.
+- API clients.
+- Browser automation.
+- HTTP services.
+- Task scheduling.
+- File watchers.
+- Job queues.
+- Workflow DAGs.
+- Automated reporting.
+- Batch processing.
+- Event-driven execution.
+
+**Developer and engineering intelligence**
+- Testing and property-based testing.
+- Static analysis.
+- Profiling.
+- Benchmarking.
+- Dependency analysis.
+- Repository inspection.
+- Documentation generation.
+- Skill registries.
+- Automated code-quality assessment.
+
+Create a capability matrix with:
+
+| Field | Description |
+|---|---|
+| Capability ID | Unique identifier |
+| Skill | Capability name |
+| Domain | Engineering category |
+| Python packages | Relevant dependencies |
+| Core function | What it enables |
+| Prerequisites | Required capabilities |
+| Blender dependency | None, optional or required |
+| Execution type | CPU, GPU, process or external |
+| Verification | How correctness is established |
+| Reusability | Other systems that can use it |
+| Qualification | Pending, tested or confirmed |
+
+Prioritize foundational capabilities that unlock multiple applications.
+
+Do not build duplicate utilities when a reliable existing implementation is available.
+
+---
+
+### 6. RESEARCH TRACK B — HEADLESS BLENDER PYTHON ARCHITECTURE
+
+Investigate three execution models independently.
+
+**Mode 1: Blender executable in background mode**
+
+Research execution patterns such as:
+
+`blender --background --factory-startup --python-exit-code 1 --python worker.py -- --spec job.json`
+
+Investigate:
+
+- Blender executable discovery.
+- Python worker scripts.
+- Command-line argument parsing.
+- Process supervision.
+- Exit-code handling.
+- Timeouts.
+- Logging.
+- Resource management.
+- CPU and GPU rendering.
+- Batch execution.
+- File and artifact handoff.
+- Windows and Linux deployment.
+
+**Mode 2: Blender as an importable Python module**
+
+Research the supported `bpy` package and Blender Python module builds.
+
+Determine:
+
+- Which releases have official or maintained wheels.
+- Which CPython versions are supported.
+- ABI compatibility.
+- Windows compatibility.
+- Linux compatibility.
+- Package size.
+- Native dependency requirements.
+- GPU limitations.
+- Differences from running the Blender executable.
+- Supported and unsupported functionality.
+- Deployment reliability.
+
+Do not assume `pip install bpy` works with every Python installation.
+
+**Mode 3: Persistent or remote Blender workers**
+
+Investigate whether long-running workers, isolated job processes, service-based workers, RPC, or other execution patterns offer practical advantages.
+
+Compare them on:
+
+- Startup overhead.
+- Memory use.
+- Throughput.
+- Fault isolation.
+- Recovery.
+- Scalability.
+- Operational complexity.
+- Security.
+
+Deliver a decision matrix recommending a canonical execution model and identifying where alternatives are justified.
+
+---
+
+### 7. RESEARCH TRACK C — PYTHON TO BLENDER INTEGRATION CONTRACT
+
+Design a deterministic integration boundary.
+
+The proposed architecture should use:
+
+**Pure Python orchestrator → Validated job specification → Blender worker → Verified artifact → Pure Python downstream processing.**
+
+Define the contracts for:
+
+1. Job specification.
+2. Worker initialization.
+3. Asset input.
+4. Geometry transfer.
+5. Simulation input.
+6. Rendering parameters.
+7. Export configuration.
+8. Result envelope.
+9. Error handling.
+10. Artifact verification.
+
+Evaluate the following data transport approaches:
+
+- Pydantic JSON specifications.
+- NumPy arrays.
+- NPZ checkpoints.
+- PyArrow.
+- Shared memory.
+- Memory-mapped arrays.
+- glTF.
+- USD.
+
+Prefer JSON for small control messages and suitable binary formats for dense numerical data.
+
+Define:
+
+- Schema version.
+- Array names.
+- Data types.
+- Shapes.
+- Coordinate systems.
+- Units.
+- Index conventions.
+- Checksums.
+- Compression.
+- Required and optional fields.
+- Backward compatibility.
+- Migration strategy.
+
+NPZ loading must be secure. Evaluate the use of `allow_pickle=False` and strict validation of array dimensions and sizes.
+
+### Topology preservation
+
+Research the distinction between:
+
+- Simulation topology.
+- Fitted geometry topology.
+- UV topology.
+- Render topology.
+- Export topology.
+
+Preserve the existing Maximus topology bridge concept.
+
+Investigate how mappings such as `uv_to_welded_map` can preserve vertex identity across transformations.
+
+Determine how to prevent:
+
+- Lost solver indices.
+- Broken boundary masks.
+- Unintended vertex welding.
+- Displaced seams.
+- Invalid normals.
+- Index remapping errors.
+- Geometry drift.
+
+Evaluate efficient Blender mesh population using `foreach_set()` versus Python-list conversion and `from_pydata()`.
+
+Keep performance claims benchmark-dependent.
+
+---
+
+### 8. RESEARCH TRACK D — BLENDER GEOMETRY, GARMENT PHYSICS AND RENDERING
+
+Research Blender's capabilities and limitations as an engineering execution engine.
+
+Cover:
+
+**Geometry**
+- `bpy.data`.
+- `bmesh`.
+- Mesh creation and modification.
+- Vertex, edge and face attributes.
+- Custom attributes.
+- UV layers.
+- Mesh validation.
+- Topology preservation.
+- Mesh conversion.
+- Procedural geometry.
+
+**Rigging**
+- Armature creation.
+- Bone hierarchy.
+- Skinning.
+- Weight assignment.
+- Pose-space deformation.
+- Shape keys.
+- Rig validation.
+- Animation export.
+
+**Garment construction**
+- Pattern-to-mesh conversion.
+- Panel construction.
+- Seam reconstruction.
+- Boundary identification.
+- Thickness.
+- Cloth properties.
+- Collision geometry.
+- Layer separation.
+- Garment fitting.
+
+**Physics**
+- Blender cloth.
+- Collision systems.
+- External physics solvers.
+- CUDA/Warp-based approaches.
+- Newton or alternative simulation systems where appropriate.
+
+Do not assume Blender's built-in cloth simulation is the optimal solver for every Maximus requirement.
+
+Compare physical accuracy, stability, determinism, scalability and integration effort.
+
+**Rendering**
+- Cycles.
+- Eevee.
+- Camera generation.
+- Lighting systems.
+- Material generation.
+- Render layers.
+- AOVs.
+- Batch rendering.
+- GPU configuration.
+- Image and video export.
+
+**Export**
+- glTF/GLB.
+- USD.
+- FBX.
+- OBJ.
+- Render passes.
+- Textures.
+- Metadata.
+- Animation.
+- Delivery packages.
+
+Establish an explicit separation between computational geometry, Blender scene construction, rendering and export.
+
+---
+
+### 9. RESEARCH TRACK E — REUSABLE SKILL AND WORKFLOW ENGINE
+
+Integrate Blender into the existing skill architecture rather than creating isolated scripts.
+
+Research a machine-readable skill contract, potentially based on `SKILL.md` plus structured metadata.
+
+Every skill should define:
+
+- Skill identifier.
+- Name and description.
+- Version.
+- Inputs.
+- Outputs.
+- Preconditions.
+- Dependencies.
+- Execution environment.
+- Resource requirements.
+- Side effects.
+- Timeout.
+- Retry policy.
+- Idempotency.
+- Verification rules.
+- Failure conditions.
+- Test fixtures.
+- Qualification status.
+
+Design workflow composition using a reactive Directed Acyclic Graph.
+
+Evaluate:
+
+- A lightweight custom DAG runner.
+- Prefect.
+- Dagster.
+- Temporal.
+- Other appropriate open-source orchestration frameworks.
+
+Preserve the existing modular-monolith direction unless research demonstrates a concrete reason to change it.
+
+Investigate SQLite WAL persistence, checkpointing, dynamic node invalidation, dependency tracking, caching and recovery.
+
+Provide example workflows:
+
+1. Pure Python geometry processing.
+2. Python → Blender geometry generation.
+3. NPZ → Blender mesh injection → GLB.
+4. Python garment preparation → external physics → Blender rendering.
+5. Automated product image generation.
+6. Multi-product batch rendering.
+7. 3D asset inspection and validation.
+
+---
+
+### 10. RESEARCH TRACK F — MCP AND AGENT ORCHESTRATION
+
+Research how ChatGPT, Antigravity and other coding agents can operate the engineering environment through MCP.
+
+Investigate:
+
+- MCP server architecture.
+- Tool discovery.
+- Typed tool inputs.
+- Resource exposure.
+- Prompt templates.
+- Long-running job handling.
+- Execution status.
+- Cancellation.
+- Structured error reporting.
+- Artifact retrieval.
+
+Separate agent responsibilities:
+
+**Research agent:** Finds documentation, repositories and implementation evidence.
+
+**Architecture agent:** Produces schemas, interface definitions and implementation plans.
+
+**Implementation agent:** Develops deterministic Python modules.
+
+**Blender worker:** Executes validated 3D jobs.
+
+**Verification agent:** Inspects test evidence and output contracts.
+
+**Review agent:** Checks architecture compliance, regressions and unresolved issues.
+
+The agents must not independently mutate production geometry or persistent state.
+
+LLMs are proposers, not engineering truth authorities.
+
+Every proposed operation must pass:
+
+1. Schema validation.
+2. Precondition checks.
+3. Permission and security checks.
+4. Deterministic execution.
+5. Output validation.
+6. Numerical or geometric acceptance tests.
+7. Provenance recording.
+
+Investigate whether an MCP server should expose a limited set of operations such as:
+
+- `inspect_blender_environment`
+- `submit_blender_job`
+- `get_job_status`
+- `cancel_blender_job`
+- `inspect_geometry`
+- `validate_mesh`
+- `render_asset`
+- `export_asset`
+- `retrieve_artifact`
+
+Treat these as proposed interfaces, not existing tools. Define their exact schemas and security boundaries.
+
+---
+
+### 11. RESEARCH TRACK G — OPEN-SOURCE TOOLS AND PLUGINS
+
+Identify actual repositories and maintained open-source tools that could strengthen the ecosystem.
+
+Investigate categories such as:
+
+- Blender Python utilities.
+- Geometry libraries.
+- Mesh processing.
+- Scientific computing.
+- Cloth and physics simulation.
+- Procedural modeling.
+- Rendering automation.
+- glTF and USD processing.
+- Workflow orchestration.
+- Testing and numerical verification.
+- Blender add-ons.
+- Blender extensions.
+- MCP servers.
+- 3D asset viewers.
+
+For every candidate, provide:
+
+- Repository URL.
+- Official documentation.
+- Latest verified release.
+- License.
+- Language.
+- Supported Python versions.
+- Blender compatibility.
+- Dependencies.
+- Installation method.
+- Maintenance evidence.
+- Test coverage evidence.
+- Integration approach.
+- Security considerations.
+- Adoption recommendation.
+
+Distinguish GPL-compatible Blender extensions from dependencies intended to be distributed as part of a separate commercial Python product.
+
+Identify which tools should be:
+
+1. Adopted directly.
+2. Wrapped in a Python adapter.
+3. Forked.
+4. Used only as references.
+5. Replaced by a small custom implementation.
+
+Do not recommend projects solely because they have many stars.
+
+---
+
+### 12. RESEARCH TRACK H — AUTOMATION AND DEPLOYMENT
+
+Design the execution environment for local and remote workloads.
+
+Consider:
+
+- Windows 11 development.
+- CPython environments.
+- Blender's bundled Python.
+- Linux containers.
+- Docker.
+- Cloud GPU instances.
+- Google Colab.
+- Local GPU execution.
+- Remote rendering.
+- Batch processing.
+
+Use my existing Python environment as a starting point, but verify installed versions and hardware before making compatibility recommendations.
+
+Develop a resource-aware execution model:
+
+- Lightweight CPU jobs run locally.
+- Medium geometry jobs use optimized local execution.
+- Heavy batch simulations and rendering are eligible for cloud execution.
+- Jobs must be resumable.
+- Intermediate artifacts must be reusable.
+- Failed stages must not force unnecessary recomputation.
+
+Research process isolation, worker pools, concurrency limits, job queues, caching, resource monitoring and artifact storage.
+
+A Blender job should be independently identifiable, reproducible, auditable and recoverable.
+
+---
+
+### 13. SECURITY AND RELIABILITY REQUIREMENTS
+
+Assess the risks of executing Python through Blender, including:
+
+- Malicious `.blend` files.
+- Untrusted add-ons.
+- Arbitrary Python execution.
+- Unsafe asset imports.
+- Path traversal.
+- Temporary-file leakage.
+- Resource exhaustion.
+- Decompression attacks.
+- Dependency compromise.
+- Unsafe subprocess calls.
+- Unauthorized network access.
+
+Recommend:
+
+- Isolated execution directories.
+- Allowlisted operations.
+- Validated paths.
+- Process timeouts.
+- Memory and resource limits.
+- Restricted privileges.
+- Dependency pinning.
+- Artifact hashing.
+- Audit logs.
+- Controlled network access.
+- Safe failure and cleanup.
+
+Do not expose arbitrary Python execution as a public MCP tool.
+
+---
+
+### 14. COMMERCIAL AND PRACTICAL OPPORTUNITIES
+
+The objective is to expand Python engineering versatility and create reusable capabilities that can become products or services.
+
+Investigate real opportunities enabled by the combined platform.
+
+Prioritize:
+
+1. Automated fashion and garment visualization.
+2. Product visualization and batch rendering.
+3. 3D product configurators.
+4. Jewelry and gemstone placement.
+5. Garment fitting and digital mannequins.
+6. Synthetic 3D training data.
+7. Automated 3D asset preparation.
+8. Engineering visualization.
+9. Architectural visualization.
+10. Automated media production.
+11. Scientific and technical visualization.
+12. Reusable 3D production pipelines for agencies and businesses.
+
+For each opportunity determine:
+
+- Actual customer problem.
+- Target buyer.
+- Existing alternatives.
+- Required Python skills.
+- Required Blender capabilities.
+- Reusable components.
+- MVP scope.
+- Infrastructure cost drivers.
+- Difficulty.
+- Differentiation.
+- Potential recurring revenue model.
+- Validation strategy.
+
+Rank opportunities using technical feasibility, existing capability reuse, customer demand, deployment cost and time to first working product.
+
+Do not fabricate market sizes, customer demand or revenue forecasts. Clearly separate sourced facts from hypotheses.
+
+---
+
+### 15. REQUIRED TECHNICAL DELIVERABLES
+
+Produce one cohesive engineering research report containing:
+
+**Deliverable 1 — Executive architecture**
+
+Explain the final proposed Python capability ecosystem and Blender integration boundary.
+
+Include a Mermaid architecture diagram.
+
+**Deliverable 2 — Current-state capability audit**
+
+Map existing capabilities, reusable scripts, qualified skills, blocked skills and missing capabilities.
+
+Do not assume repository state without inspecting evidence.
+
+**Deliverable 3 — Pure Python skill taxonomy**
+
+Produce a prioritized catalogue of foundational and advanced capabilities.
+
+Show dependencies and qualification requirements.
+
+**Deliverable 4 — Headless Blender execution decision**
+
+Compare all three execution models and recommend a canonical approach.
+
+**Deliverable 5 — Runtime compatibility matrix**
+
+Show Python, Blender, bpy, platform, package and deployment compatibility.
+
+**Deliverable 6 — Engineering contracts**
+
+Specify:
+
+- Job schema.
+- Worker interface.
+- NPZ checkpoint schema.
+- Geometry contract.
+- Topology bridge.
+- Simulation interface.
+- Blender rendering contract.
+- Export contract.
+- Result envelope.
+
+**Deliverable 7 — Reference implementation blueprint**
+
+Provide small, runnable example architectures showing:
+
+- A normal CPython orchestrator.
+- A headless Blender worker.
+- A validated JSON job specification.
+- NPZ input and output.
+- A mesh validation stage.
+- GLB and image export.
+- Structured result reporting.
+
+Keep the examples minimal and testable. Separate pure Python files from Blender-dependent files.
+
+**Deliverable 8 — MCP orchestration specification**
+
+Define proposed MCP tool interfaces, permission boundaries and agent responsibilities.
+
+**Deliverable 9 — Open-source evaluation**
+
+Produce a comparative table of relevant repositories, libraries and extensions.
+
+**Deliverable 10 — Automation architecture**
+
+Specify how the workflows can run locally, remotely and in batches.
+
+**Deliverable 11 — Commercial opportunity matrix**
+
+Rank the most practical products and services enabled by the ecosystem.
+
+**Deliverable 12 — Implementation roadmap**
+
+Provide a staged roadmap from current capabilities to an operational integrated system.
+
+For each stage give:
+
+- Goal.
+- Prerequisites.
+- Tasks.
+- Dependencies.
+- Deliverables.
+- Verification tests.
+- Acceptance criteria.
+- Risks.
+- Exit conditions.
+
+**Deliverable 13 — Engineering decision register**
+
+Record every major architectural decision, alternatives, supporting evidence, trade-offs and unresolved questions.
+
+---
+
+### 16. IMPLEMENTATION ROADMAP PRIORITIES
+
+Organize implementation into these proposed phases:
+
+**Phase A — Current-state audit**
+
+Inspect and understand existing Python capabilities. Identify what can be reused and what needs qualification.
+
+**Phase B — Python execution foundation**
+
+Harden the execution core, schemas, subprocess supervisor, artifact handling and test infrastructure.
+
+**Phase C — Headless Blender runtime**
+
+Qualify the Blender executable and worker interface. Separately evaluate the importable `bpy` option.
+
+**Phase D — Geometry and data integration**
+
+Implement and validate NumPy/NPZ geometry transport, topology preservation and mesh validation.
+
+**Phase E — Reusable Blender skills**
+
+Develop modular skills for mesh construction, transformation, rigging, materials, cameras, lighting, rendering and exporting.
+
+**Phase F — Workflow and agent integration**
+
+Connect qualified skills to the DAG runner, skill registry and MCP interfaces.
+
+**Phase G — Automation and deployment**
+
+Implement batch execution, recovery, resource scheduling, remote workers and monitoring.
+
+**Phase H — Commercial pilots**
+
+Select the first practical products and demonstrate repeatable end-to-end delivery.
+
+Do not impose artificial deadlines. Prioritize dependency order and measurable completion criteria.
+
+---
+
+### 17. RESEARCH QUALITY AND ENGINEERING GOVERNANCE
+
+Apply these rules throughout the research:
+
+- Do not write a generic Blender tutorial.
+- Do not duplicate existing Python capabilities.
+- Do not recommend unnecessary microservices.
+- Do not make the core Python engine dependent on `bpy`.
+- Do not confuse Blender background mode with a GPU execution guarantee.
+- Do not assume a Blender API works without a GUI context.
+- Do not claim determinism without measuring it.
+- Do not combine solver topology and render topology carelessly.
+- Do not select dependencies without checking licenses.
+- Do not invent benchmarks.
+- Do not treat an LLM-generated implementation as verified.
+- Do not modify files or execute destructive operations during research without explicit permission.
+
+Every important conclusion must be labelled as one of:
+
+- Verified fact.
+- Research finding.
+- Architectural recommendation.
+- Hypothesis.
+- Unresolved question.
+
+Use citations for external claims. Include repository links, official documentation, relevant releases and reproducible benchmarks.
+
+Where evidence conflicts, present the conflict and explain which source is authoritative.
+
+---
+
+### 18. FINAL ENGINEERING QUESTION
+
+At the end, answer this question:
+
+**How do we turn the existing Python ecosystem into a versatile, modular engineering platform where ordinary Python controls computation, automation, geometry, AI-assisted workflows and data processing, while headless Blender provides a reusable 3D execution engine that can be invoked locally or remotely through deterministic, verifiable Python skills?**
+
+The final recommendation must identify:
+
+1. The smallest viable architecture.
+2. The best Blender execution model.
+3. The required foundational Python skills.
+4. The first reusable Blender skills.
+5. The essential data and topology contracts.
+6. The integration strategy for Maximus.
+7. The automation and MCP architecture.
+8. The first three practical products or services to validate.
+
+Finish with an actionable technical blueprint, dependency graph, implementation sequence and acceptance-test matrix.
+
+The objective is not to accumulate more libraries or scripts.
+
+The objective is to build a reusable Python engineering capability system that can solve more classes of problems, automate more production workflows and support multiple independent engineering products.

@@ -1,0 +1,14 @@
+{
+  "capability_id": "grok_pipeline",
+  "version": "1.0.0",
+  "description": "Extracts Grok conversations (public /share/ via headless Chrome, private /c/ via Chrome CDP on localhost:9222, raw DevTools JSON, or xAI Data Controls export) into lossless, verified PROMPTS and REPLIES Markdown, interleaved transcripts, and deduplicated X/GitHub handoff queues.",
+  "entrypoint": "code/grok_pipeline.py",
+  "execution": {
+    "command": "python -I -X utf8 code/grok_pipeline.py",
+    "timeout_seconds": 600
+  },
+  "io": {
+    "in_dir": "in",
+    "out_dir": "out"
+  }
+}
